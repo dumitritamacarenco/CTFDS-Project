@@ -5,17 +5,7 @@ sentence-transformers
 plotly
 ipykernel
 ipywidgets
-<<<<<<< HEAD
-plotpy
-nbformat>=4.2.0
-pandas
-=======
-<<<<<<< Updated upstream
-plotpy
-=======
 plotpy
 nbformat>=4.2.0
 pandas
 matplotlib
->>>>>>> Stashed changes
->>>>>>> 708dde9 (added visual graph)

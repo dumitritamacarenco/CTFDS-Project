@@ -87,7 +87,6 @@ data/
 ├── features_en.json        feature names and descriptions
 ├── products_en.json        products, types and feature names
 ├── similarity.npz          saved similarity matrix
-├── full_spectral_labels.csv
 └── eval_pairs.csv          hand-labelled pairs
 ```
 
